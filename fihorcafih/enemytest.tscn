@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dsx2c1f61sybt"]
+
+[ext_resource type="Texture2D" uid="uid://bv5fxq251b75r" path="res://Screenshot 2024-01-14 at 12.13.48 PM.png" id="1_3a0kg"]
+[ext_resource type="Script" uid="uid://b0hs0tnomjrhg" path="res://enemytest.gd" id="1_4i8o7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fpibk"]
+size = Vector3(2.500457, 1.1671143, 1)
+
+[node name="evil eniem" type="CharacterBody3D" unique_id=986989842]
+script = ExtResource("1_4i8o7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=495870938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023865223, 0.08355713, 0)
+shape = SubResource("BoxShape3D_fpibk")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1424254852]
+transform = Transform3D(0.15891731, 0, 0, 0, 0.09356903, 0, 0, 0, 1, 0, 0, 0)
+texture = ExtResource("1_3a0kg")

@@ -16,3 +16,6 @@ shape = SubResource("BoxShape3D_fpibk")
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=855710193]
 transform = Transform3D(0.8999999, 0, -3.5527137e-15, 0, 0.8999999, 0, 0, 0, 0.60735416, 0, 0, 0)
 texture = ExtResource("1_44a57")
+
+[node name="Timer" type="Timer" parent="." unique_id=1112537175]
+wait_time = 2.0

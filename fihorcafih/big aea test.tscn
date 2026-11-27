@@ -1,16 +1,22 @@
 [gd_scene format=3 uid="uid://8hcw604r4804"]
 
 [ext_resource type="PackedScene" uid="uid://cqrcni8opo15w" path="res://orca.tscn" id="1_er0d1"]
+[ext_resource type="Script" uid="uid://crk7cuxu1tvfh" path="res://camera_3d.gd" id="2_pl7j1"]
+[ext_resource type="PackedScene" uid="uid://dsx2c1f61sybt" path="res://enemytest.tscn" id="3_ut78c"]
 
 [node name="Node3D" type="Node3D" unique_id=767345425]
+
+[node name="evil eniem" parent="." unique_id=986989842 instance=ExtResource("3_ut78c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8456125, 2.5349045, 0)
 
 [node name="CharacterBody3D" parent="." unique_id=2014897043 instance=ExtResource("1_er0d1")]
 transform = Transform3D(1, 0, -1.0133184e-07, 0, 1, 0, 1.0133184e-07, 0, 1, 0, 1.609432, 0)
 
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1132265449]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.60510254, -0.15966797, -0.016448975)
-use_collision = true
-size = Vector3(6.3654785, 0.68066406, 7.7748413)
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D" unique_id=1779957517]
+transform = Transform3D(1, -1.4913274e-08, 9.9368464e-08, -1.1313329e-08, 0.9659259, 0.25881904, -9.98424e-08, -0.258819, 0.9659259, -0.812827, 0.78338647, 6.164971)
+script = ExtResource("2_pl7j1")
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1779957517]
-transform = Transform3D(1, 1.1313338e-08, 1.4894296e-09, -1.1313338e-08, 0.9659259, 0.25881907, 1.489429e-09, -0.25881907, 0.9659258, -0.8128276, 3.8010125, 5.6068854)
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1132265449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031085014, -0.18929482, -3.029255)
+use_collision = true
+size = Vector3(28.045883, 0.68066406, 13.849335)
