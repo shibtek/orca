@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://jxpkskpo5c2t"]
+
+[ext_resource type="Script" uid="uid://bd6bg05sxhldj" path="res://csg_cylinder_3d.gd" id="1_lijah"]
+
+[node name="Node3D" type="Node3D" unique_id=774297377]
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1985543047]
+transform = Transform3D(1, 0, 0, 0, 0.33560994, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("1_lijah")

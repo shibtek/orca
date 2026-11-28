@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://k13pdqvgi176"]
+
+[node name="Control" type="Control" unique_id=407611572]
+layout_mode = 3
+anchor_right = 0.99500006
+anchor_bottom = 1.0
+offset_right = -0.2401123
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
