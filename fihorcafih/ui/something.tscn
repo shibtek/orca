@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://nofxsv7s55ne"]
+
+[ext_resource type="Texture2D" uid="uid://bw4hxh7j7lmsb" path="res://icon.svg" id="1_mq1yu"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1247513745]
+
+[node name="Control" type="Control" parent="." unique_id=699870224]
+layout_mode = 3
+anchor_right = 0.257
+anchor_bottom = 0.20700002
+offset_right = 3.9360046
+offset_bottom = 6.863983
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1662901728]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.077
+anchor_bottom = 0.901
+offset_top = -1.0
+offset_right = 9.899994
+offset_bottom = -0.041000366
+texture = ExtResource("1_mq1yu")

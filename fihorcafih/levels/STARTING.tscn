@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://bwv3sfjh554bi"]
 
-[ext_resource type="Texture2D" uid="uid://buiw74mldobol" path="res://floorteemp2.png" id="1_iug24"]
+[ext_resource type="Texture2D" uid="uid://buiw74mldobol" path="res://worldTextures/floorteemp2.png" id="1_iug24"]
 [ext_resource type="PackedScene" uid="uid://cqrcni8opo15w" path="res://orca.tscn" id="1_k0fwg"]
 [ext_resource type="Script" uid="uid://crk7cuxu1tvfh" path="res://camera_3d.gd" id="2_sw26k"]
-[ext_resource type="Texture2D" uid="uid://teibfqrjm1ue" path="res://Underwater BG Blank.png" id="3_sw26k"]
-[ext_resource type="Texture2D" uid="uid://bd7wby4j1cc0t" path="res://bgbg.png" id="4_bfjpc"]
+[ext_resource type="Texture2D" uid="uid://teibfqrjm1ue" path="res://worldTextures/Underwater BG Blank.png" id="3_sw26k"]
+[ext_resource type="Texture2D" uid="uid://bd7wby4j1cc0t" path="res://worldTextures/bgbg.png" id="4_bfjpc"]
+[ext_resource type="PackedScene" uid="uid://nofxsv7s55ne" path="res://ui/something.tscn" id="6_6wvi7"]
+[ext_resource type="PackedScene" uid="uid://jxpkskpo5c2t" path="res://chesttest.tscn" id="7_1oivx"]
+[ext_resource type="PackedScene" uid="uid://cj6ar5odkak8x" path="res://counter up up up.tscn" id="8_oa2uy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfjpc"]
 shading_mode = 0
-albedo_color = Color(0.032369886, 0.087300785, 0.22277609, 1)
+albedo_color = Color(0.21889704, 0.3740388, 0.7474757, 1)
 albedo_texture = ExtResource("1_iug24")
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_sw26k"]
@@ -35,12 +38,16 @@ size = Vector3(47.512634, 14.252136, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jc0xa"]
 
+[sub_resource type="MeshLibrary" id="MeshLibrary_fpibk"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jc0xa"]
+
 [node name="Node3D" type="Node3D" unique_id=988304642]
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=922911426]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.19973, -0.00015258789, -1.931097)
 autosmooth = true
-smoothing_angle = 43.3
+smoothing_angle = 44.1
 use_collision = true
 size = Vector3(46.893784, 0.69195557, 15.930279)
 material = SubResource("StandardMaterial3D_bfjpc")
@@ -53,7 +60,11 @@ transform = Transform3D(1, -1.4913274e-08, 9.9368464e-08, -1.1313329e-08, 0.9659
 script = ExtResource("2_sw26k")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1878539430]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6265326, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.932897, 3.6265326, 6.218032)
+light_color = Color(0.66678476, 0.7868218, 0.97329515, 1)
+light_energy = 16.0
+light_indirect_energy = 14.228
+light_volumetric_fog_energy = 11.851
 light_size = 0.72
 distance_fade_enabled = true
 distance_fade_length = 1267.19
@@ -93,3 +104,28 @@ shape = SubResource("BoxShape3D_jc0xa")
 [node name="Sprite3D" type="Sprite3D" parent="background/CollisionShape3D" unique_id=718312920]
 transform = Transform3D(1.3288985, 0, 0, 0, 1.0539784, 0, 0, 0, 1, 3.5873127, 6.6970577, 10.821953)
 texture = ExtResource("4_bfjpc")
+
+[node name="GridMap" type="GridMap" parent="." unique_id=1997217088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.19973, -0.00015258789, -1.931097)
+mesh_library = SubResource("MeshLibrary_fpibk")
+physics_material = SubResource("PhysicsMaterial_jc0xa")
+
+[node name="CanvasLayer" parent="." unique_id=1247513745 instance=ExtResource("6_6wvi7")]
+
+[node name="Node3D" parent="." unique_id=774297377 instance=ExtResource("7_1oivx")]
+transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, 0, 0.45790416, 0)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=2000444895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.885979, 3.6265326, -11.08855)
+light_color = Color(0.66678476, 0.7868218, 0.97329515, 1)
+light_energy = 16.0
+light_indirect_energy = 14.228
+light_volumetric_fog_energy = 11.851
+light_size = 0.72
+distance_fade_enabled = true
+distance_fade_length = 1267.19
+omni_range = 25.449068
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=362991449]
+
+[node name="Control" parent="CanvasLayer2" unique_id=203793255 instance=ExtResource("8_oa2uy")]

@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjbipf3kwtqml"
-path.s3tc="res://.godot/imported/OMG.png-fd59d91a2aa088e68489d2e7932041c0.s3tc.ctex"
+uid="uid://b18mk0u7p0ukw"
+path.s3tc="res://.godot/imported/floor temp.png-93fdd4658b10ca2b72bc65d329c681d8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://OMG.png"
-dest_files=["res://.godot/imported/OMG.png-fd59d91a2aa088e68489d2e7932041c0.s3tc.ctex"]
+source_file="res://worldTextures/floor temp.png"
+dest_files=["res://.godot/imported/floor temp.png-93fdd4658b10ca2b72bc65d329c681d8.s3tc.ctex"]
 
 [params]
 

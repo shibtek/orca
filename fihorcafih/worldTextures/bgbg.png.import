@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://teibfqrjm1ue"
-path.s3tc="res://.godot/imported/Underwater BG Blank.png-c75c93f4cf414dbbad40f9ab1867e2a0.s3tc.ctex"
+uid="uid://bd7wby4j1cc0t"
+path.s3tc="res://.godot/imported/bgbg.png-92ad4b0d8b8b407a2f30f78275b39e3d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Underwater BG Blank.png"
-dest_files=["res://.godot/imported/Underwater BG Blank.png-c75c93f4cf414dbbad40f9ab1867e2a0.s3tc.ctex"]
+source_file="res://worldTextures/bgbg.png"
+dest_files=["res://.godot/imported/bgbg.png-92ad4b0d8b8b407a2f30f78275b39e3d.s3tc.ctex"]
 
 [params]
 

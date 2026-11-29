@@ -3,8 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://cqrcni8opo15w" path="res://orca.tscn" id="1_er0d1"]
 [ext_resource type="Script" uid="uid://crk7cuxu1tvfh" path="res://camera_3d.gd" id="2_pl7j1"]
 [ext_resource type="PackedScene" uid="uid://dsx2c1f61sybt" path="res://enemytest.tscn" id="3_ut78c"]
-[ext_resource type="Texture2D" uid="uid://b18mk0u7p0ukw" path="res://floor temp.png" id="4_hc2gg"]
-[ext_resource type="Texture2D" uid="uid://bjbipf3kwtqml" path="res://OMG.png" id="5_08f68"]
+[ext_resource type="Texture2D" uid="uid://b18mk0u7p0ukw" path="res://worldTextures/floor temp.png" id="4_hc2gg"]
+[ext_resource type="Texture2D" uid="uid://bjbipf3kwtqml" path="res://worldTextures/OMG.png" id="5_08f68"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fpibk"]
 albedo_texture = ExtResource("4_hc2gg")

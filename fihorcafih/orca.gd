@@ -4,6 +4,15 @@ extends CharacterBody3D
 var SPEED = 6.0
 const walk = 6.0
 const JUMP_VELOCITY = 6.5
+var WEE = 1;
+@export var cd := 2.0
+@onready var cdtimer: Timer = $CooldownTimer
+
+#func woahhwah(_delta: float) -> void:
+	#if Input.is_action_pressed("dash") and cd.is_stopped():
+		#pass
+	
+
 
 
 func _physics_process(delta: float) -> void:
@@ -19,8 +28,10 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("sprint"):
 		SPEED = 12.5
 
+#
 
 	if Input.is_action_just_released("sprint"):
+		
 		SPEED = walk
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.

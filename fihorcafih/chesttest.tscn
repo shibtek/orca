@@ -1,9 +1,28 @@
 [gd_scene format=3 uid="uid://jxpkskpo5c2t"]
 
-[ext_resource type="Script" uid="uid://bd6bg05sxhldj" path="res://csg_cylinder_3d.gd" id="1_lijah"]
+[ext_resource type="ArrayMesh" uid="uid://qnv6lndhaxqy" path="res://Untitled.obj" id="1_bxdmm"]
+[ext_resource type="Script" uid="uid://cwdpe02t61y7g" path="res://opensesame.gd" id="2_2lcql"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fpibk"]
+size = Vector3(1, 1.146904, 1.7918854)
 
 [node name="Node3D" type="Node3D" unique_id=774297377]
+script = ExtResource("2_2lcql")
 
-[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1985543047]
-transform = Transform3D(1, 0, 0, 0, 0.33560994, 0, 0, 0, 1, 0, 0, 0)
-script = ExtResource("1_lijah")
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=432978596]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+mesh = ExtResource("1_bxdmm")
+script = ExtResource("2_2lcql")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1392963855]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.47483715, 0.013427733)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=982223981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002632141, -0.0050354023)
+shape = SubResource("BoxShape3D_fpibk")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=539227266]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1433593749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5900659, -0.031455994)
+shape = SubResource("BoxShape3D_fpibk")

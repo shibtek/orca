@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b18mk0u7p0ukw"
-path.s3tc="res://.godot/imported/floor temp.png-e45787430f8a62e919806269c59d1589.s3tc.ctex"
+uid="uid://teibfqrjm1ue"
+path.s3tc="res://.godot/imported/Underwater BG Blank.png-1b2974f59f481aa746cd11660e481d58.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://floor temp.png"
-dest_files=["res://.godot/imported/floor temp.png-e45787430f8a62e919806269c59d1589.s3tc.ctex"]
+source_file="res://worldTextures/Underwater BG Blank.png"
+dest_files=["res://.godot/imported/Underwater BG Blank.png-1b2974f59f481aa746cd11660e481d58.s3tc.ctex"]
 
 [params]
 

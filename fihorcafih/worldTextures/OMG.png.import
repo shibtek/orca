@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buiw74mldobol"
-path.s3tc="res://.godot/imported/floorteemp2.png-e36c1e2cb7d5e5a62956fa08706d8a1d.s3tc.ctex"
+uid="uid://bjbipf3kwtqml"
+path.s3tc="res://.godot/imported/OMG.png-6241737093924a52b6155ae77ed8af0d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://floorteemp2.png"
-dest_files=["res://.godot/imported/floorteemp2.png-e36c1e2cb7d5e5a62956fa08706d8a1d.s3tc.ctex"]
+source_file="res://worldTextures/OMG.png"
+dest_files=["res://.godot/imported/OMG.png-6241737093924a52b6155ae77ed8af0d.s3tc.ctex"]
 
 [params]
 
