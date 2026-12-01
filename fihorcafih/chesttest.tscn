@@ -3,8 +3,10 @@
 [ext_resource type="ArrayMesh" uid="uid://qnv6lndhaxqy" path="res://Untitled.obj" id="1_bxdmm"]
 [ext_resource type="Script" uid="uid://cwdpe02t61y7g" path="res://opensesame.gd" id="2_2lcql"]
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_bxdmm"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_fpibk"]
-size = Vector3(1, 1.146904, 1.7918854)
+size = Vector3(1, 0.936079, 1.372776)
 
 [node name="Node3D" type="Node3D" unique_id=774297377]
 script = ExtResource("2_2lcql")
@@ -14,15 +16,19 @@ transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
 mesh = ExtResource("1_bxdmm")
 script = ExtResource("2_2lcql")
 
-[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1392963855]
+[node name="RigidBody3D" type="StaticBody3D" parent="." unique_id=1590259341]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.47483715, 0.013427733)
 
+[node name="Area3D" type="Area3D" parent="RigidBody3D" unique_id=539227266]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, -0.4748372, -0.013427735)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D/Area3D" unique_id=1433593749]
+transform = Transform3D(2.3400745, 0, 0, 0, 2.3400745, 0, 0, 0, 2.3400745, 0, 0.3342589, 0.029738903)
+shape = SubResource("SphereShape3D_bxdmm")
+
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=982223981]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002632141, -0.0050354023)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.008879662, 0.0068187723)
 shape = SubResource("BoxShape3D_fpibk")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=539227266]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1433593749]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5900659, -0.031455994)
-shape = SubResource("BoxShape3D_fpibk")
+[connection signal="body_entered" from="RigidBody3D/Area3D" to="." method="getin"]
+[connection signal="body_exited" from="RigidBody3D/Area3D" to="." method="getout"]

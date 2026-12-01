@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bd7wby4j1cc0t" path="res://worldTextures/bgbg.png" id="4_bfjpc"]
 [ext_resource type="PackedScene" uid="uid://nofxsv7s55ne" path="res://ui/something.tscn" id="6_6wvi7"]
 [ext_resource type="PackedScene" uid="uid://jxpkskpo5c2t" path="res://chesttest.tscn" id="7_1oivx"]
-[ext_resource type="PackedScene" uid="uid://cj6ar5odkak8x" path="res://counter up up up.tscn" id="8_oa2uy"]
+[ext_resource type="PackedScene" uid="uid://cj6ar5odkak8x" path="res://ui/counter up up up.tscn" id="8_oa2uy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfjpc"]
 shading_mode = 0
@@ -41,6 +41,9 @@ size = Vector3(47.512634, 14.252136, 1)
 [sub_resource type="MeshLibrary" id="MeshLibrary_fpibk"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jc0xa"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e3v80"]
+albedo_color = Color(0.27754414, 0.23019919, 0.50977534, 1)
 
 [node name="Node3D" type="Node3D" unique_id=988304642]
 
@@ -91,7 +94,7 @@ use_collision = true
 size = Vector3(54.911865, 26.755127, 20.675674)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1697732664]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.081505, 8.067627, -1.8590508)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.482952, 8.067627, -1.9012947)
 use_collision = true
 size = Vector3(70.07544, 16.026855, 17.302284)
 
@@ -102,7 +105,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -22.910563)
 shape = SubResource("BoxShape3D_jc0xa")
 
 [node name="Sprite3D" type="Sprite3D" parent="background/CollisionShape3D" unique_id=718312920]
-transform = Transform3D(1.3288985, 0, 0, 0, 1.0539784, 0, 0, 0, 1, 3.5873127, 6.6970577, 10.821953)
+transform = Transform3D(1.3288985, 0, 0, 0, 1.0539784, 0, 0, 0, 1, 3.5873127, 6.6970577, 11.775404)
 texture = ExtResource("4_bfjpc")
 
 [node name="GridMap" type="GridMap" parent="." unique_id=1997217088]
@@ -113,7 +116,7 @@ physics_material = SubResource("PhysicsMaterial_jc0xa")
 [node name="CanvasLayer" parent="." unique_id=1247513745 instance=ExtResource("6_6wvi7")]
 
 [node name="Node3D" parent="." unique_id=774297377 instance=ExtResource("7_1oivx")]
-transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, 0, 0.45790416, 0)
+transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, 8.992712, 1.4677026, -8.938734)
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=2000444895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.885979, 3.6265326, -11.08855)
@@ -129,3 +132,14 @@ omni_range = 25.449068
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=362991449]
 
 [node name="Control" parent="CanvasLayer2" unique_id=203793255 instance=ExtResource("8_oa2uy")]
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=523659093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.100588, -7.9984627, -8.862586)
+use_collision = true
+size = Vector3(8.653992, 19.09143, 7.013315)
+material = SubResource("StandardMaterial3D_e3v80")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1122358968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.081505, 8.067627, -1.8590508)
+use_collision = true
+size = Vector3(70.07544, 16.026855, 17.302284)

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ce5c4mscmjjf3"]
+
+[ext_resource type="Script" uid="uid://dgbnfv28y7j6p" path="res://ui/inventorytest.gd" id="1_mni1t"]
+[ext_resource type="PackedScene" uid="uid://cj6ar5odkak8x" path="res://ui/counter up up up.tscn" id="1_prcni"]
+[ext_resource type="Script" uid="uid://cg0d80e4lees5" path="res://ui/statistics.gd" id="2_5qf7j"]
+
+[node name="Inventory" type="Control" unique_id=1265696710]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mni1t")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1557291476]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 32.0
+offset_right = 1107.0
+offset_bottom = 600.0
+color = Color(0.47839457, 0.1391533, 0.23909062, 1)
+
+[node name="Currency" parent="." unique_id=203793255 instance=ExtResource("1_prcni")]
+layout_mode = 1
+offset_left = 43.0
+offset_top = 50.0
+offset_right = -64.0
+offset_bottom = -65.0
+
+[node name="Label" type="Label" parent="." unique_id=861411468]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 100.0
+offset_right = 219.0
+offset_bottom = 167.0
+text = "Stats:
+"
+script = ExtResource("2_5qf7j")
