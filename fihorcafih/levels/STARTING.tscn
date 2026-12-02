@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bd7wby4j1cc0t" path="res://worldTextures/bgbg.png" id="4_bfjpc"]
 [ext_resource type="PackedScene" uid="uid://nofxsv7s55ne" path="res://ui/something.tscn" id="6_6wvi7"]
 [ext_resource type="PackedScene" uid="uid://jxpkskpo5c2t" path="res://chesttest.tscn" id="7_1oivx"]
+[ext_resource type="PackedScene" uid="uid://ce5c4mscmjjf3" path="res://ui/inventorytest.tscn" id="8_egicw"]
 [ext_resource type="PackedScene" uid="uid://cj6ar5odkak8x" path="res://ui/counter up up up.tscn" id="8_oa2uy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfjpc"]
@@ -130,6 +131,8 @@ distance_fade_length = 1267.19
 omni_range = 25.449068
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=362991449]
+
+[node name="Inventory" parent="CanvasLayer2" unique_id=1265696710 instance=ExtResource("8_egicw")]
 
 [node name="Control" parent="CanvasLayer2" unique_id=203793255 instance=ExtResource("8_oa2uy")]
 
